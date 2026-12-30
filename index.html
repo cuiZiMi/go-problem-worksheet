@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>围棋题单</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="row">
+<select id="level"></select>
+<button class="primary" id="gen">生成20题</button>
+<button id="allans">全部答案</button>
+<button id="png">导出图片</button>
+<button id="pdf">导出PDF</button>
+<span id="msg">手筋10+死活10 · 全黑先 · 点题换题</span>
+</div></header>
+<main>
+<div id="sheet"><div id="title"></div><div id="grid"></div></div>
+<div id="hist"><h3>历史</h3><div id="hlist"></div></div>
+</main>
+<script src="app.js"></script></body></html>
